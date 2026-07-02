@@ -1,0 +1,206 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build preparar_dataset",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "preparar_dataset.cpp",
+        "-o",
+        "preparar_dataset.exe",
+        "-std=c++17",
+        "-I",
+        "C:/OpenCV/install_mingw/include",
+        "-L",
+        "C:/OpenCV/install_mingw/x64/mingw/lib",
+        "-lopencv_core4110",
+        "-lopencv_imgcodecs4110",
+        "-lopencv_imgproc4110",
+        "-lopencv_highgui4110",
+        "-lopencv_video4110",
+        "-lopencv_videoio4110",
+        "-lopencv_calib3d4110",
+        "-lopencv_ximgproc4110",
+        "-lopencv_features2d4110",
+        "-lopencv_objdetect4110"
+      ],
+      "options": {
+        "cwd": "C:/Users/torit/Documents/ultimoIntento/unidad3/trabajo3/PROYECTO-3"
+      },
+      "problemMatcher": [
+        "$gcc"
+      ]
+    },
+    {
+      "label": "build extract_signature",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "extract_signature.cpp",
+        "-o",
+        "extract_signature.exe",
+        "-std=c++17",
+        "-I",
+        "C:/OpenCV/install_mingw/include",
+        "-L",
+        "C:/OpenCV/install_mingw/x64/mingw/lib",
+        "-lopencv_core4110",
+        "-lopencv_imgcodecs4110",
+        "-lopencv_imgproc4110",
+        "-lopencv_highgui4110",
+        "-lopencv_video4110",
+        "-lopencv_videoio4110",
+        "-lopencv_calib3d4110",
+        "-lopencv_ximgproc4110",
+        "-lopencv_features2d4110",
+        "-lopencv_objdetect4110"
+      ],
+      "options": {
+        "cwd": "C:/Users/torit/Documents/ultimoIntento/unidad3/trabajo3/PROYECTO-3"
+      },
+      "problemMatcher": [
+        "$gcc"
+      ]
+    },
+    {
+      "label": "build generate_database",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "generate_database.cpp",
+        "-o",
+        "generate_database.exe",
+        "-std=c++17",
+        "-I",
+        "C:/OpenCV/install_mingw/include",
+        "-L",
+        "C:/OpenCV/install_mingw/x64/mingw/lib",
+        "-lopencv_core4110",
+        "-lopencv_imgcodecs4110",
+        "-lopencv_imgproc4110",
+        "-lopencv_highgui4110",
+        "-lopencv_video4110",
+        "-lopencv_videoio4110",
+        "-lopencv_calib3d4110",
+        "-lopencv_ximgproc4110",
+        "-lopencv_features2d4110",
+        "-lopencv_objdetect4110"
+      ],
+      "options": {
+        "cwd": "C:/Users/torit/Documents/ultimoIntento/unidad3/trabajo3/PROYECTO-3"
+      },
+      "problemMatcher": [
+        "$gcc"
+      ]
+    },
+    {
+      "label": "build classifier",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "classifier.cpp",
+        "-o",
+        "classifier.exe",
+        "-std=c++17",
+        "-I",
+        "C:/OpenCV/install_mingw/include",
+        "-L",
+        "C:/OpenCV/install_mingw/x64/mingw/lib",
+        "-lopencv_core4110",
+        "-lopencv_imgcodecs4110",
+        "-lopencv_imgproc4110",
+        "-lopencv_highgui4110",
+        "-lopencv_video4110",
+        "-lopencv_videoio4110",
+        "-lopencv_calib3d4110",
+        "-lopencv_ximgproc4110",
+        "-lopencv_features2d4110",
+        "-lopencv_objdetect4110"
+      ],
+      "options": {
+        "cwd": "C:/Users/torit/Documents/ultimoIntento/unidad3/trabajo3/PROYECTO-3"
+      },
+      "problemMatcher": [
+        "$gcc"
+      ]
+    },
+    {
+      "label": "build augment_dataset",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "augment_dataset.cpp",
+        "-o",
+        "augment_dataset.exe",
+        "-std=c++17",
+        "-I",
+        "C:/OpenCV/install_mingw/include",
+        "-L",
+        "C:/OpenCV/install_mingw/x64/mingw/lib",
+        "-lopencv_core4110",
+        "-lopencv_imgcodecs4110",
+        "-lopencv_imgproc4110",
+        "-lopencv_highgui4110",
+        "-lopencv_video4110",
+        "-lopencv_videoio4110",
+        "-lopencv_calib3d4110",
+        "-lopencv_ximgproc4110",
+        "-lopencv_features2d4110",
+        "-lopencv_objdetect4110"
+      ],
+      "options": {
+        "cwd": "C:/Users/torit/Documents/ultimoIntento/unidad3/trabajo3/PROYECTO-3"
+      },
+      "problemMatcher": [
+        "$gcc"
+      ]
+    },
+    {
+      "label": "build evaluate_train_test",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "evaluate_train_test.cpp",
+        "-o",
+        "evaluate_train_test.exe",
+        "-std=c++17",
+        "-I",
+        "C:/OpenCV/install_mingw/include",
+        "-L",
+        "C:/OpenCV/install_mingw/x64/mingw/lib",
+        "-lopencv_core4110",
+        "-lopencv_imgcodecs4110",
+        "-lopencv_imgproc4110",
+        "-lopencv_highgui4110",
+        "-lopencv_video4110",
+        "-lopencv_videoio4110",
+        "-lopencv_calib3d4110",
+        "-lopencv_ximgproc4110",
+        "-lopencv_features2d4110",
+        "-lopencv_objdetect4110"
+      ],
+      "options": {
+        "cwd": "C:/Users/torit/Documents/ultimoIntento/unidad3/trabajo3/PROYECTO-3"
+      },
+      "problemMatcher": [
+        "$gcc"
+      ]
+    },
+    {
+      "label": "build TODOS",
+      "dependsOn": [
+        "build preparar_dataset",
+        "build extract_signature",
+        "build generate_database",
+        "build classifier",
+        "build augment_dataset",
+        "build evaluate_train_test"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
